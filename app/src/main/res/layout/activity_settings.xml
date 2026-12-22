@@ -1,0 +1,199 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/scroll"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true"
+    android:fillViewport="true"
+    android:scrollbars="none">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingHorizontal="20dp"
+        android:paddingTop="14dp"
+        android:paddingBottom="24dp">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+            <ImageButton
+                android:id="@+id/back"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:src="@drawable/back"
+                android:contentDescription="@string/back"
+                android:background="@drawable/soft"
+                android:foreground="?android:attr/selectableItemBackground" />
+            <TextView
+                android:id="@+id/title"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:text="@string/settings"
+                android:textSize="21sp"
+                android:textColor="@color/ink"
+                android:textStyle="bold"
+                android:layout_weight="1"
+                android:layout_marginStart="14dp" />
+        </LinearLayout>
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/theme"
+            android:textSize="18sp"
+            android:textColor="@color/ink"
+            android:textStyle="bold"
+            android:layout_marginTop="20dp" />
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="9dp"
+            android:padding="4dp"
+            android:background="@drawable/well">
+            <Button
+                android:id="@+id/light"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:text="@string/light"
+                android:layout_weight="1" style="@style/Option" />
+            <Button
+                android:id="@+id/dark"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:text="@string/dark"
+                android:layout_weight="1" style="@style/Option" />
+        </LinearLayout>
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/language"
+            android:textSize="18sp"
+            android:textColor="@color/ink"
+            android:textStyle="bold"
+            android:layout_marginTop="20dp" />
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="9dp"
+            android:padding="4dp"
+            android:background="@drawable/well">
+            <Button
+                android:id="@+id/ru"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:text="@string/ru"
+                android:layout_weight="1" style="@style/Option" />
+            <Button
+                android:id="@+id/en"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:text="@string/en"
+                android:layout_weight="1" style="@style/Option" />
+        </LinearLayout>
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/icon"
+            android:textSize="18sp"
+            android:textColor="@color/ink"
+            android:textStyle="bold"
+            android:layout_marginTop="20dp" />
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="10dp"
+            android:gravity="center_vertical">
+            <ImageButton
+                android:id="@+id/violet"
+                android:layout_width="74dp"
+                android:layout_height="74dp"
+                android:background="@drawable/icon_option"
+                android:src="@drawable/icon_violet"
+                android:padding="6dp"
+                android:scaleType="fitCenter"
+                android:contentDescription="@string/violet"
+                android:layout_marginEnd="14dp" />
+            <ImageButton
+                android:id="@+id/mint"
+                android:layout_width="74dp"
+                android:layout_height="74dp"
+                android:background="@drawable/icon_option"
+                android:src="@drawable/icon_mint"
+                android:padding="6dp"
+                android:scaleType="fitCenter"
+                android:contentDescription="@string/mint"
+                android:layout_marginEnd="14dp" />
+            <ImageButton
+                android:id="@+id/orange"
+                android:layout_width="74dp"
+                android:layout_height="74dp"
+                android:background="@drawable/icon_option"
+                android:src="@drawable/icon_orange"
+                android:padding="6dp"
+                android:scaleType="fitCenter"
+                android:contentDescription="@string/orange"
+                android:layout_marginEnd="14dp" />
+        </LinearLayout>
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/icon_note"
+            android:textSize="14sp"
+            android:textColor="@color/muted"
+            android:layout_marginTop="8dp" />
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/custom"
+            android:textSize="18sp"
+            android:textColor="@color/ink"
+            android:textStyle="bold"
+            android:layout_marginTop="20dp" />
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/custom_info"
+            android:textSize="14sp"
+            android:textColor="@color/muted"
+            android:layout_marginTop="6dp" />
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginTop="12dp">
+            <ImageView
+                android:id="@+id/preview"
+                android:layout_width="54dp"
+                android:layout_height="54dp"
+                android:background="@drawable/tint"
+                android:scaleType="centerCrop"
+                android:visibility="gone"
+                android:importantForAccessibility="no"
+                android:layout_marginEnd="12dp" />
+            <Button
+                android:id="@+id/choose"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:text="@string/choose"
+                android:layout_weight="1" style="@style/Action" />
+        </LinearLayout>
+        <Button
+            android:id="@+id/pin"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/pin"
+            android:layout_marginTop="10dp"
+            android:visibility="gone" style="@style/Action" />
+        <Button
+            android:id="@+id/reset"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/reset"
+            android:layout_marginTop="10dp"
+            android:visibility="gone" style="@style/Option" />
+    </LinearLayout>
+</ScrollView>

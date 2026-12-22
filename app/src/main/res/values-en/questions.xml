@@ -1,0 +1,163 @@
+<resources>
+    <!-- Вопрос, четыре ответа по порядку, затем пояснение. -->
+    <string-array name="meme_1">
+        <item>Which reaction goes with this hooded cat?</item>
+        <item>Sure</item>
+        <item>Okak</item>
+        <item>I see</item>
+        <item>It happens</item>
+        <item>Okak is a Russian reaction to unexpected news, like “Oh, wow.”</item>
+    </string-array>
+    <string-array name="meme_2">
+        <item>What is the creature in the bathtub called?</item>
+        <item>Shlyop</item>
+        <item>Kvakun</item>
+        <item>Brdyshch</item>
+        <item>Khlyupych</item>
+        <item>The name in the meme is Брдыщ (Brdyshch), a comic sound effect.</item>
+    </string-array>
+    <string-array name="meme_3">
+        <item>What reason does the woman give in the clip?</item>
+        <item>Because he is Muslim</item>
+        <item>The director decided</item>
+        <item>It is a day off</item>
+        <item>It is about soup</item>
+        <item>In this scene, her reply refers to religion.</item>
+    </string-array>
+    <string-array name="meme_4">
+        <item>Which number is associated with this streamer?</item>
+        <item>17</item>
+        <item>52</item>
+        <item>24</item>
+        <item>42</item>
+        <item>Viewers use 42 as part of a greeting.</item>
+    </string-array>
+    <string-array name="meme_5">
+        <item>Which city gave this season of Mellstroynost its name?</item>
+        <item>Balashikha</item>
+        <item>Mytishchi</item>
+        <item>Khimki</item>
+        <item>Podolsk</item>
+        <item>The season shares its name with Mytishchi, a city near Moscow.</item>
+    </string-array>
+    <string-array name="meme_6">
+        <item>How does the meme describe life in the USSR?</item>
+        <item>Full of music</item>
+        <item>From dawn to dusk</item>
+        <item>Quiet and unhurried</item>
+        <item>At full speed</item>
+        <item>The caption looks back on a slower pace of life.</item>
+    </string-array>
+    <string-array name="meme_7">
+        <item>What does the girl call her phone?</item>
+        <item>Samson</item>
+        <item>iPhoney</item>
+        <item>Ksiomi</item>
+        <item>Opa</item>
+        <item>The joke is about how she pronounces the phone brand.</item>
+    </string-array>
+    <string-array name="meme_8">
+        <item>What kind of pet is Plaksik in the video?</item>
+        <item>Guinea pig</item>
+        <item>Dormouse</item>
+        <item>Hamster</item>
+        <item>Chinchilla</item>
+        <item>In the clip, Plaksik is introduced as a pet guinea pig.</item>
+    </string-array>
+    <string-array name="meme_9">
+        <item>What nickname does the man with a fan for a head go by?</item>
+        <item>Draft</item>
+        <item>Vozdukhan</item>
+        <item>Windrider</item>
+        <item>Turboman</item>
+        <item>Vozdukhan comes from the Russian word for air, a hint to the fan.</item>
+    </string-array>
+    <string-array name="meme_10">
+        <item>Complete the line “Pick up the phone, …”</item>
+        <item>Sweetie</item>
+        <item>Sunshine</item>
+        <item>Baby</item>
+        <item>Bunny</item>
+        <item>The Russian word in the line is «детка», meaning “baby”.</item>
+    </string-array>
+    <string-array name="it_1">
+        <item>How many bits are in a byte?</item>
+        <item>2</item>
+        <item>4</item>
+        <item>8</item>
+        <item>16</item>
+        <item>One byte contains eight bits. Two bytes contain 16 bits.</item>
+    </string-array>
+    <string-array name="it_2">
+        <item>Which component executes program instructions?</item>
+        <item>Processor</item>
+        <item>Monitor</item>
+        <item>Keyboard</item>
+        <item>Speakers</item>
+        <item>The processor reads instructions and performs calculations.</item>
+    </string-array>
+    <string-array name="it_3">
+        <item>Where does a program usually keep data while running?</item>
+        <item>In the power supply</item>
+        <item>In the monitor</item>
+        <item>In the mouse</item>
+        <item>In RAM</item>
+        <item>Random access memory provides fast access to current data.</item>
+    </string-array>
+    <string-array name="it_4">
+        <item>Which of these is a programming language?</item>
+        <item>JPEG</item>
+        <item>Java</item>
+        <item>USB</item>
+        <item>Wi-Fi</item>
+        <item>The logic of this quiz is also written in Java.</item>
+    </string-array>
+    <string-array name="it_5">
+        <item>Which Java operator tests two int values for equality?</item>
+        <item>=</item>
+        <item>!=</item>
+        <item>==</item>
+        <item>+</item>
+        <item>Two equals signs compare values. A single equals sign assigns a value.</item>
+    </string-array>
+    <string-array name="it_6">
+        <item>What is the index of the first element in a Java array?</item>
+        <item>0</item>
+        <item>1</item>
+        <item>−1</item>
+        <item>10</item>
+        <item>An array of four elements has indices from 0 to 3.</item>
+    </string-array>
+    <string-array name="it_7">
+        <item>Which file extension is used for screen layouts in this project?</item>
+        <item>.mp3</item>
+        <item>.xml</item>
+        <item>.jpg</item>
+        <item>.zip</item>
+        <item>XML describes the buttons, text and layout on the screen.</item>
+    </string-array>
+    <string-array name="it_8">
+        <item>What does a PNG file usually contain?</item>
+        <item>A Java program</item>
+        <item>An audio track</item>
+        <item>A spreadsheet</item>
+        <item>A raster image</item>
+        <item>PNG stores a grid of pixels and supports transparency.</item>
+    </string-array>
+    <string-array name="it_9">
+        <item>What is binary 101 in decimal?</item>
+        <item>3</item>
+        <item>4</item>
+        <item>5</item>
+        <item>6</item>
+        <item>The place values from right to left are 1, 2 and 4. Add 4 and 1.</item>
+    </string-array>
+    <string-array name="it_10">
+        <item>What is Git used for?</item>
+        <item>Editing photos</item>
+        <item>Tracking code changes</item>
+        <item>Sharing Wi-Fi</item>
+        <item>Playing videos</item>
+        <item>Git commits save versions of a project that you can compare.</item>
+    </string-array>
+</resources>

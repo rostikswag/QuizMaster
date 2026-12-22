@@ -1,0 +1,14 @@
+<resources>
+    <color name="page">#141423</color>
+    <color name="surface">#202036</color>
+    <color name="ink">#F7F6FF</color>
+    <color name="muted">#C0BFD8</color>
+    <color name="line">#36354F</color>
+    <color name="accent">#B9ABFF</color>
+    <color name="tint">#392F67</color>
+    <color name="good_bg">#133F36</color>
+    <color name="good">#87F2BD</color>
+    <color name="bad_bg">#501F33</color>
+    <color name="bad">#FFADB3</color>
+    <color name="soft">#2B2A42</color>
+</resources>

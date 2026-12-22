@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="216" viewBox="0 0 1040 216" role="img" aria-labelledby="title description">
+  <title id="title">Quiz — викторина для Android</title>
+  <desc id="description">Мемы и информатика. Двадцать вопросов на русском и английском языках.</desc>
+  <rect x="0" y="0" width="1040" height="216" rx="22" fill="#241F49"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="44" y="47" fill="#BFB2FC" font-weight="700" font-size="16" letter-spacing="2">ANDROID  /  JAVA  /  XML</text>
+    <text x="40" y="130" fill="#FFFFFF" font-size="83" font-weight="700" letter-spacing="-3">Quiz</text>
+    <text x="45" y="177" fill="#EBE9FF" font-size="25">Мемы и информатика</text>
+    <path d="M491 47V169 M663 65V151 M833 65V151" stroke="#5B527F" stroke-width="1.5"/>
+    <g text-anchor="middle" font-size="52" font-weight="700">
+      <text x="576" y="113" fill="#AD9CFF">2</text>
+      <text x="748" y="113" fill="#80E8CD">20</text>
+      <text x="928" y="113" fill="#FFB29E">4</text>
+    </g>
+    <g text-anchor="middle" fill="#F0EFFF" font-size="20">
+      <text x="576" y="148">темы</text>
+      <text x="748" y="148">вопросов</text>
+      <text x="928" y="148">варианта</text>
+    </g>
+  </g>
+</svg>

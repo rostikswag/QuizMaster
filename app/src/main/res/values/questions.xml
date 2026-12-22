@@ -1,0 +1,163 @@
+<resources>
+    <!-- Вопрос, четыре ответа по порядку, затем пояснение. -->
+    <string-array name="meme_1">
+        <item>Какая реакция стала подписью к коту в капюшоне?</item>
+        <item>Ну да</item>
+        <item>Окак</item>
+        <item>Понятно</item>
+        <item>Бывает</item>
+        <item>«Окак» пишут в ответ на неожиданную новость.</item>
+    </string-array>
+    <string-array name="meme_2">
+        <item>Как зовут существо из ванны?</item>
+        <item>Шлёп</item>
+        <item>Квакун</item>
+        <item>Брдыщ</item>
+        <item>Хлюпыч</item>
+        <item>В этом меме существо получило имя «Брдыщ».</item>
+    </string-array>
+    <string-array name="meme_3">
+        <item>Чем героиня объясняет свой ответ в ролике?</item>
+        <item>Потому что он мусульманин</item>
+        <item>Так решил режиссёр</item>
+        <item>Сегодня выходной</item>
+        <item>Всё дело в супе</item>
+        <item>В этой сцене героиня ссылается на веру собеседника.</item>
+    </string-array>
+    <string-array name="meme_4">
+        <item>Какое число связано с мемом про этого стримера?</item>
+        <item>17</item>
+        <item>52</item>
+        <item>24</item>
+        <item>42</item>
+        <item>Число 42 стало частью приветствия его зрителей.</item>
+    </string-array>
+    <string-array name="meme_5">
+        <item>Какой город дал название этому сезону «Меллстройности»?</item>
+        <item>Балашиха</item>
+        <item>Мытищи</item>
+        <item>Химки</item>
+        <item>Подольск</item>
+        <item>Название сезона совпадает с названием подмосковного города Мытищи.</item>
+    </string-array>
+    <string-array name="meme_6">
+        <item>Как в меме описывают жизнь в СССР?</item>
+        <item>Весело и с песней</item>
+        <item>С утра до ночи</item>
+        <item>Тихо, не спеша</item>
+        <item>На полной скорости</item>
+        <item>В подписи к мему вспоминают спокойный ритм жизни.</item>
+    </string-array>
+    <string-array name="meme_7">
+        <item>Как девушка называет свой телефон?</item>
+        <item>Самсон</item>
+        <item>Айфончик</item>
+        <item>Ксиоми</item>
+        <item>Опа</item>
+        <item>Шутка строится на том, как звучит название телефона.</item>
+    </string-array>
+    <string-array name="meme_8">
+        <item>Кто такой Плаксик из ролика?</item>
+        <item>Морская свинка</item>
+        <item>Соня</item>
+        <item>Хомяк</item>
+        <item>Шиншилла</item>
+        <item>В ролике Плаксика представляют как домашнюю морскую свинку.</item>
+    </string-array>
+    <string-array name="meme_9">
+        <item>Как прозвали героя с вентилятором вместо головы?</item>
+        <item>Сквозняк</item>
+        <item>Воздухан</item>
+        <item>Ветролёт</item>
+        <item>Турбомен</item>
+        <item>Подсказка в имени — поток воздуха от вентилятора.</item>
+    </string-array>
+    <string-array name="meme_10">
+        <item>Какое обращение пропущено в «Возьми телефон, …»?</item>
+        <item>Крошка</item>
+        <item>Солнце</item>
+        <item>Детка</item>
+        <item>Зайка</item>
+        <item>В этой строчке к собеседнице обращаются «детка».</item>
+    </string-array>
+    <string-array name="it_1">
+        <item>Сколько бит в одном байте?</item>
+        <item>2</item>
+        <item>4</item>
+        <item>8</item>
+        <item>16</item>
+        <item>Байт состоит из восьми битов. Два байта — это 16 бит.</item>
+    </string-array>
+    <string-array name="it_2">
+        <item>Какой компонент выполняет инструкции программы?</item>
+        <item>Процессор</item>
+        <item>Монитор</item>
+        <item>Клавиатура</item>
+        <item>Колонки</item>
+        <item>Процессор читает инструкции и выполняет вычисления.</item>
+    </string-array>
+    <string-array name="it_3">
+        <item>Где программа обычно хранит данные во время работы?</item>
+        <item>В блоке питания</item>
+        <item>В мониторе</item>
+        <item>В мыши</item>
+        <item>В оперативной памяти</item>
+        <item>Оперативная память даёт быстрый доступ к текущим данным.</item>
+    </string-array>
+    <string-array name="it_4">
+        <item>Что из этого относится к языкам программирования?</item>
+        <item>JPEG</item>
+        <item>Java</item>
+        <item>USB</item>
+        <item>Wi-Fi</item>
+        <item>На Java написана и логика этой викторины.</item>
+    </string-array>
+    <string-array name="it_5">
+        <item>Какой символ в Java проверяет равенство двух чисел типа int?</item>
+        <item>=</item>
+        <item>!=</item>
+        <item>==</item>
+        <item>+</item>
+        <item>Двойной знак равенства сравнивает значения, а одинарный присваивает.</item>
+    </string-array>
+    <string-array name="it_6">
+        <item>Какой индекс у первого элемента массива в Java?</item>
+        <item>0</item>
+        <item>1</item>
+        <item>−1</item>
+        <item>10</item>
+        <item>В массиве из четырёх элементов индексы идут от 0 до 3.</item>
+    </string-array>
+    <string-array name="it_7">
+        <item>Какое расширение обычно имеет файл разметки экрана в этом проекте?</item>
+        <item>.mp3</item>
+        <item>.xml</item>
+        <item>.jpg</item>
+        <item>.zip</item>
+        <item>В XML описаны кнопки, надписи и их расположение.</item>
+    </string-array>
+    <string-array name="it_8">
+        <item>Что обычно хранится в файле PNG?</item>
+        <item>Программа на Java</item>
+        <item>Звуковая дорожка</item>
+        <item>Таблица</item>
+        <item>Растровое изображение</item>
+        <item>PNG хранит изображение в виде сетки пикселей и поддерживает прозрачность.</item>
+    </string-array>
+    <string-array name="it_9">
+        <item>Чему равно двоичное число 101 в десятичной системе?</item>
+        <item>3</item>
+        <item>4</item>
+        <item>5</item>
+        <item>6</item>
+        <item>Разряды справа налево имеют веса 1, 2 и 4. Складываем 4 и 1.</item>
+    </string-array>
+    <string-array name="it_10">
+        <item>Для чего используют Git?</item>
+        <item>Для обработки фото</item>
+        <item>Для истории изменений кода</item>
+        <item>Для раздачи интернета</item>
+        <item>Для воспроизведения видео</item>
+        <item>Коммиты Git сохраняют версии проекта. Их можно сравнивать.</item>
+    </string-array>
+</resources>
